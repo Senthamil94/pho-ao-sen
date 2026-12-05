@@ -138,7 +138,7 @@ $$('a[href^="#"]').forEach(a=>{
 });
 
 /* Promo flyer. Set to false to hide without removing the image. */
-var FLYER_ENABLED = false;
+var FLYER_ENABLED = true;
 function closeFlyer(){
   var flyer = $("#flyer");
   if(!flyer) return;
